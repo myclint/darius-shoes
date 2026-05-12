@@ -1,0 +1,18 @@
+{
+  "name": "darius",
+  "version": "1.0.0",
+  "description": "We provide an easy way for shoe lovers to find the best shoe for their sporting needs.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  },
+  "author": "Clinton",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "pg": "^8.20.0"
+  }
+}
